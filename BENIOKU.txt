@@ -1,0 +1,5 @@
+KURULUM: Python 3 kurun ("Add to PATH" işaretli). Klasörde: py -m pip install -r requirements.txt
+ÇALIŞTIRMA: py main.py  (veya calistir.bat)
+KULLANIM: Projeler > Yeni Proje. Projeyi seçip "Görevleri Aç" > Yeni Görev.
+"Durumu Değiştir" ile görevi tamamlayın; yüzde ve grafikler kendiliğinden güncellenir.
+Veriler projeler.db dosyasındadır. Arayüz dosyaları (ui/) Qt Designer ile düzenlenebilir.
